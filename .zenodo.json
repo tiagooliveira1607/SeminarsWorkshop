@@ -1,0 +1,15 @@
+{
+  "title": "MWK: pipeline, ontology and SHACL profile for 5-star WikiProject Medicine article quality data",
+  "upload_type": "software",
+  "creators": [
+    { "name": "João, Pedro" },
+    { "name": "Oliveira, Tiago" }
+  ],
+  "description": "Project snapshot: ontology (https://w3id.org/mwk/), SHACL shapes, conversion pipeline and the generated 5-star data. Data under CC BY-SA 4.0 (adapted from a CC BY-SA 3.0 source), ontology under CC BY 4.0, code under MIT.",
+  "license": "CC-BY-SA-4.0",
+  "keywords": ["Linked Data", "SHACL", "Wikipedia", "data quality", "FAIR"],
+  "related_identifiers": [
+    { "identifier": "10.5281/zenodo.24661879", "relation": "isSupplementedBy", "scheme": "doi" },
+    { "identifier": "10.25747/wfzk-h937", "relation": "isDerivedFrom", "scheme": "doi" }
+  ]
+}
