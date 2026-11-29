@@ -1,7 +1,7 @@
 # MWK: 5-star Linked Data for WikiProject Medicine article quality
 
 This project turns a 3-star CSV dataset about the quality of health-related Wikipedia
-articles into a 5-star knowledge graph. It contains the vocabulary (ontology), the
+articles into a 5-star Linked Open Data. It contains the vocabulary (ontology), the
 Linked Data Application Profile expressed as SHACL shapes, the conversion pipeline and
 the generated RDF data.
 
