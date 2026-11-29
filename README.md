@@ -82,5 +82,5 @@ All are listed in `data/issues.csv`:
 ## How to cite
 
 - 5-star data: https://doi.org/10.5281/zenodo.24661879
-- Project snapshot (this repository): the DOI is added after the v1.0 release.
+- Project snapshot (this repository): https://doi.org/10.5281/zenodo.24663612
 - Source dataset: https://doi.org/10.25747/wfzk-h937
