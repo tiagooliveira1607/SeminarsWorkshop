@@ -1,0 +1,70 @@
+Class	Property	Description	Candidate RDF terms	Selected term	Reason	Range	Card.	Encoding	Term
+Dataset	title	Name of the dataset	dcterms:title	dcterms:title	Standard term for the title of a resource	literal (rdf:langString)	1	language tag	Reused
+Dataset	creator	Person who created the dataset	dcterms:creator, prov:wasAttributedTo	dcterms:creator	States authorship, while prov:wasAttributedTo states provenance	IRI (foaf:Person)	1..n	—	Reused
+Dataset	licence	Licence the dataset is published under	dcterms:license, dcterms:rights	dcterms:license	Points to the licence itself, while dcterms:rights is any rights statement	IRI	1	SPDX licence URI (ours CC-BY-SA-4.0, source CC-BY-SA-3.0)	Reused
+Dataset	created	Date the dataset was created	dcterms:created, dcterms:issued	dcterms:created	Matches the creation date on the landing page, while dcterms:issued is the publication date	literal (xsd:date)	1	ISO 8601	Reused
+Dataset	—	The published dataset as a whole	dctype:Dataset, dcat:Dataset	dctype:Dataset	From the same Dublin Core family as the dataset’s properties, while dcat:Dataset adds another vocabulary	—	—	—	Reused
+Person	name	Name of the person	foaf:name	foaf:name	Made for a person's name and from the same vocabulary as foaf:Person	literal (string)	1	—	Reused
+Person	—	A person who created the dataset	foaf:Person	foaf:Person	Widely used class for people that works with foaf:name	—	—	—	Reused
+Dataset	source	Dataset that this dataset was derived from	dcterms:source, prov:wasDerivedFrom	dcterms:source	Dublin Core term already used for the other dataset properties	IRI (Dataset)	0..1	DOI	Reused
+Article	—	Wikipedia article in the WikiProject Medicine top 1000 list	fabio:WikipediaEntry, sioct:WikiArticle	mwk:Article	Subclass of fabio:WikipediaEntry that adds the scope of this dataset, while sioct:WikiArticle covers any wiki	—	—	—	Mint
+Article	name	Title of the Wikipedia article	dcterms:title	dcterms:title	Same term as the dataset title	literal (rdf:langString)	1	language tag (@en)	Reused
+Article	lang	Language of the article	dcterms:language	dcterms:language	Standard term for the language of a resource, from a vocabulary already used	literal (xsd:language)	1	"BCP 47 (""en"")"	Reused
+Article	wikipediaPageTopic	Wikidata item for the article's topic	foaf:primaryTopic, dcterms:source	foaf:primaryTopic	States what the article is about, while dcterms:source would mean the data came from Wikidata	IRI	0..1	"sh:pattern ""^http://www\\.wikidata\\.org/entity/Q[1-9][0-9]*$"""	Reused
+Article	dataset	Dataset the article belongs to	dcterms:isPartOf, void:inDataset	dcterms:isPartOf	Expresses the same link as void:inDataset without adding another vocabulary	IRI (Dataset)	1	DOI	Reused
+Article	rank	Rank position in the top 1000 list	none found	mwk:rank	No existing term with this meaning	literal (xsd:positiveInteger)	0..1	1–1000	Mint
+Article	articleLength	Text size in number of characters	dcterms:extent	mwk:articleLength	Stores the number of characters directly, while dcterms:extent expects a size description	literal (xsd:nonNegativeInteger)	1	characters	Mint
+Article	age	Article's age, in days	dcterms:created	mwk:age	Keeps the age in days as given in the source, while dcterms:created would need a date	literal (xsd:nonNegativeInteger)	1	days	Mint
+Article	translated	Whether the article was translated by the Healthcare Translation Task Force	none found	mwk:translated	No existing term with this meaning	literal (xsd:boolean)	1	source 0/1 → false/true	Mint
+Article	codes	Number of medical codes in the article's templates	none found	mwk:codes	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+Article	editActivity	Links the article to its edit activity	none found	mwk:hasEditActivity	Links to a class defined in this model	IRI (EditActivity)	1	—	Mint
+Article	structure	Links the article to its structure	none found	mwk:hasStructure	Links to a class defined in this model	IRI (ArticleStructure)	1	—	Mint
+Article	quality	Links the article to its quality measurement	dqv:hasQualityMeasurement	dqv:hasQualityMeasurement	W3C standard link from a resource to its quality measurements, which improves interoperability	IRI (dqv:QualityMeasurement)	0..n	One measurement per metric	Reused
+Article	assess	Quality rating according to WikiProject Medicine	none found	mwk:qualityClass	No existing term with this meaning	IRI (skos:Concept)	1	mwk:QualityScale (FA, FL, A, GA, B, C, Start, Stub, List, Unassessed), source 'Unknown' → Unassessed	Mint
+Article	Importance	Importance according to WikiProject Medicine	none found	mwk:importance	No existing term with this meaning	IRI (skos:Concept)	1	mwk:ImportanceScale (Top, High, Mid, Low, NA, Unknown), source 'Unknown' → Unknown	Mint
+EditActivity	—	Edit activity statistics of an article	prov:Activity	mwk:EditActivity	Groups the article's edit counts, while prov:Activity describes a single action in time	—	—	—	Mint
+EditActivity	numEdits	Number of edits made to the article	none found	mwk:numEdits	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+EditActivity	numUniqueEditors	Number of distinct authors of the article's edits	sioc:num_authors	sioc:num_authors	Counts the unique authors who contributed, with no domain restriction, so it fits the edit activity and improves interoperability	literal (xsd:nonNegativeInteger)	1	—	Reused
+EditActivity	numAnonEdits	Number of edits by anonymous editors	none found	mwk:numAnonEdits	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+EditActivity	numRegisteredEdits	Number of edits by registered editors	none found	mwk:numRegisteredEdits	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+EditActivity	numReverts	Number of reverts of earlier edits	none found	mwk:numReverts	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+EditActivity	numWpEdits	Number of edits by WikiProject Medicine admins	none found	mwk:numWpEdits	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+EditActivity	connectivity	Number of articles linked to this one through common editors	none found	mwk:connectivity	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+EditActivity	medianRevertTime	Median time before an edit is reverted	none found	mwk:medianRevertTime	No existing term with this meaning	literal (xsd:decimal)	1	unit not stated in the source	Mint
+EditActivity	diversity	Unique editors divided by total edits	none found	mwk:diversity	No existing term with this meaning	literal (xsd:decimal)	1	ratio 0–1	Mint
+EditActivity	adminShare	Share of edits made by administrators	none found	mwk:adminShare	No existing term with this meaning	literal (xsd:decimal)	1	ratio 0–1	Mint
+EditActivity	wpmShare	Share of edits made by WikiProject Medicine admins	none found	mwk:wpmShare	No existing term with this meaning	literal (xsd:decimal)	1	ratio 0–1	Mint
+ArticleStructure	—	Structural elements of an article	none found	mwk:ArticleStructure	No existing term with this meaning	—	—	—	Mint
+ArticleStructure	numInnerLinks	Links in the text to other Wikipedia pages	none found	mwk:numInnerLinks	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+ArticleStructure	numExternalLinks	Links to content outside Wikipedia	none found	mwk:numExternalLinks	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+ArticleStructure	numBrokenLinks	Links to pages that are currently unavailable	none found	mwk:numBrokenLinks	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+ArticleStructure	repLinks	Number of links to reputable sources	none found	mwk:repLinks	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+ArticleStructure	numImages	Number of images in the article	none found	mwk:numImages	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+ArticleStructure	numInfobox	Number of health-related infoboxes	none found	mwk:numInfobox	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	0–2	Mint
+ArticleStructure	InfoboxValues	Number of values in health-related infoboxes	none found	mwk:infoboxValues	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+ArticleStructure	InfoboxImages	Number of images in health-related infoboxes	none found	mwk:infoboxImages	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+ArticleStructure	numTemplates	Number of health-related templates	none found	mwk:numTemplates	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+ArticleStructure	numRecSections	Number of recommended sections	none found	mwk:numRecSections	No existing term with this meaning	literal (xsd:nonNegativeInteger)	1	—	Mint
+ArticleStructure	infoNoise	Information left after stemming and stopword removal, divided by the original size	none found	mwk:infoNoise	No existing term with this meaning	literal (xsd:decimal)	1	ratio 0–1	Mint
+QualityMeasurement	—	One measured value of a quality metric for an article	dqv:QualityMeasurement	dqv:QualityMeasurement	W3C standard class for a single quality measurement	—	—	—	Reused
+QualityMeasurement	metric	Metric the value measures	dqv:isMeasurementOf	dqv:isMeasurementOf	Standard DQV link from a measurement to its metric	IRI (dqv:Metric)	1	One of the 13 mwk metrics	Reused
+QualityMeasurement	value	Value of the measurement	dqv:value	dqv:value	Standard DQV property for the measured value	literal (xsd:decimal)	1	—	Reused
+dqv:Metric	—	A quality metric defined in the source study	dqv:Metric	dqv:Metric	Standard DQV class for a quality metric	—	—	—	Reused
+skos:ConceptScheme	—	WikiProject Medicine quality scale for articles	none found	mwk:QualityScale	No existing term with this meaning	—	—	Concepts: mwk:FA, mwk:FL, mwk:A, mwk:GA, mwk:B, mwk:C, mwk:Start, mwk:Stub, mwk:List, mwk:Unassessed	Mint
+skos:ConceptScheme	—	WikiProject Medicine importance scale	none found	mwk:ImportanceScale	No existing term with this meaning	—	—	Concepts: mwk:Top, mwk:High, mwk:Mid, mwk:Low, mwk:NA, mwk:Unknown	Mint
+QualityMeasurement	flesch	Flesch reading ease score	dqv:value	mwk:Flesch (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	0..1	Can be negative. Source uses -1 for not assessed, which clashes with real scores, not assessed = no measurement	Mint
+QualityMeasurement	kincaid	Kincaid score	dqv:value	mwk:Kincaid (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	0..1	Source uses -1 for not assessed, not assessed = no measurement	Mint
+QualityMeasurement	authority	Authority computed score	dqv:value	mwk:Authority (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	1	—	Mint
+QualityMeasurement	completeness	Completeness computed score	dqv:value	mwk:Completeness (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	1	—	Mint
+QualityMeasurement	informativeness	Informativeness computed score	dqv:value	mwk:Informativeness (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	1	—	Mint
+QualityMeasurement	consistency	Consistency computed score	dqv:value	mwk:Consistency (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	1	—	Mint
+QualityMeasurement	currency	Currency computed score	dqv:value	mwk:Currency (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	1	—	Mint
+QualityMeasurement	volatility	Volatility computed score	dqv:value	mwk:Volatility (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	1	—	Mint
+QualityMeasurement	complexity	Complexity computed score	dqv:value	mwk:Complexity (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	1	—	Mint
+QualityMeasurement	HAuthority	HealthAuthority computed score	dqv:value	mwk:HAuthority (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	1	—	Mint
+QualityMeasurement	HCompleteness	HealthCompleteness computed score	dqv:value	mwk:HCompleteness (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	1	—	Mint
+QualityMeasurement	HInformativeness	HealthInformativeness computed score	dqv:value	mwk:HInformativeness (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	1	—	Mint
+QualityMeasurement	HConsistency	HealthConsistency computed score	dqv:value	mwk:HConsistency (dqv:Metric)	Minted once as a dqv:Metric and used with dqv:isMeasurementOf, instead of as a property	measurement with dqv:value literal (xsd:decimal)	1	—	Mint
+skos:Concept	label	Readable name of the concept	skos:prefLabel, rdfs:label	skos:prefLabel	Marks which name is the main one among possible alternatives, which rdfs:label cannot do	literal (rdf:langString)	1	"language tag (""Featured article""@en)"	Reused
+skos:Concept	code	Code of the concept as written in the source	skos:notation	skos:notation	Made for short codes such as FA	literal (string)	1	"as in source (""FA"")"	Reused
+skos:Concept	scheme	Scheme the concept belongs to	skos:inScheme	skos:inScheme	Standard SKOS link from a concept to its scheme	IRI (skos:ConceptScheme)	1	—	Reused
