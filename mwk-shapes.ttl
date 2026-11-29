@@ -229,3 +229,86 @@ mwksh:ConceptShape
         sh:minCount 1 ; sh:maxCount 1 ;
         sh:message "A concept must belong to exactly one concept scheme." ;
     ] .
+
+# Per-metric cardinality (matrix: 1 for 11 metrics, 0..1 for Flesch and Kincaid)
+mwksh:ArticleMeasurementsShape
+    a sh:NodeShape ;
+    sh:targetClass mwk:Article ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:Authority ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs exactly one Authority measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:Completeness ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs exactly one Completeness measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:Informativeness ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs exactly one Informativeness measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:Consistency ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs exactly one Consistency measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:Currency ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs exactly one Currency measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:Volatility ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs exactly one Volatility measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:Complexity ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs exactly one Complexity measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:HAuthority ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs exactly one HAuthority measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:HCompleteness ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs exactly one HCompleteness measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:HInformativeness ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs exactly one HInformativeness measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:HConsistency ] ;
+        sh:qualifiedMinCount 1 ; sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs exactly one HConsistency measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:Flesch ] ;
+        sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs at most one Flesch measurement." ;
+    ] ;
+    sh:property [
+        sh:path dqv:hasQualityMeasurement ;
+        sh:qualifiedValueShape [ sh:path dqv:isMeasurementOf ; sh:hasValue mwk:Kincaid ] ;
+        sh:qualifiedMaxCount 1 ;
+        sh:message "An article needs at most one Kincaid measurement." ;
+    ] .
