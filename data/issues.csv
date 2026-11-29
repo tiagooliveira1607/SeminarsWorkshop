@@ -1,0 +1,73 @@
+id,title,column,value,issue,action
+372,Emergency use authorization,assess,Unknown,unknown quality class,mapped to mwk:Unassessed
+372,Emergency use authorization,Importance,Unknown,unknown importance,mapped to mwk:Unknown
+557,Moderna COVID-19 vaccine,rank,#N/A,missing rank,no mwk:rank triple
+557,Moderna COVID-19 vaccine,assess,Unknown,unknown quality class,mapped to mwk:Unassessed
+557,Moderna COVID-19 vaccine,Importance,Unknown,unknown importance,mapped to mwk:Unknown
+604,Oxford–AstraZeneca COVID-19 vaccine,rank,#N/A,missing rank,no mwk:rank triple
+604,Oxford–AstraZeneca COVID-19 vaccine,assess,Unknown,unknown quality class,mapped to mwk:Unassessed
+604,Oxford–AstraZeneca COVID-19 vaccine,Importance,Unknown,unknown importance,mapped to mwk:Unknown
+621,Pfizer-BioNTech COVID-19 vaccine,rank,#N/A,missing rank,no mwk:rank triple
+621,Pfizer-BioNTech COVID-19 vaccine,assess,Unknown,unknown quality class,mapped to mwk:Unassessed
+621,Pfizer-BioNTech COVID-19 vaccine,Importance,Unknown,unknown importance,mapped to mwk:Unknown
+2140,Corticosteroid,flesch,-1,-1 (not assessed),no measurement node
+5128,Statistics of the COVID-19 pandemic in the United States,assess,Unknown,unknown quality class,mapped to mwk:Unassessed
+8119,Tasuku Honjo,Importance,Unknown,unknown importance,mapped to mwk:Unknown
+10348,Neurodiversity,flesch,-1,-1 (not assessed),no measurement node
+10409,Schizoaffective disorder,flesch,-1,-1 (not assessed),no measurement node
+13364,Socrates,rank,#N/A,missing rank,no mwk:rank triple
+13364,Socrates,assess,Unknown,unknown quality class,mapped to mwk:Unassessed
+15441,Dysautonomia,flesch,-1,-1 (not assessed),no measurement node
+25196,Adderall,flesch,-1,-1 (not assessed),no measurement node
+33891,Everywhere at the End of Time,assess,Unknown,unknown quality class,mapped to mwk:Unassessed
+33891,Everywhere at the End of Time,Importance,Unknown,unknown importance,mapped to mwk:Unknown
+73987,Eluru outbreak,Importance,Unknown,unknown importance,mapped to mwk:Unknown
+23,Severe acute respiratory syndrome coronavirus 2,name,Severe acute respiratory syndrome coronavirus 2,page renamed since 2021,"linked through current title 'SARS-CoV-2', dcterms:title keeps the 2021 title"
+24,Coronavirus disease 2019,name,Coronavirus disease 2019,page renamed since 2021,"linked through current title 'COVID-19', dcterms:title keeps the 2021 title"
+38,Misinformation related to the COVID-19 pandemic,name,Misinformation related to the COVID-19 pandemic,page renamed since 2021,"linked through current title 'COVID-19 misinformation', dcterms:title keeps the 2021 title"
+415,Gam-COVID-Vac,name,Gam-COVID-Vac,page renamed since 2021,"linked through current title 'Sputnik V COVID-19 vaccine', dcterms:title keeps the 2021 title"
+462,Hypoxia (medical),name,Hypoxia (medical),page renamed since 2021,"linked through current title 'Hypoxia (medicine)', dcterms:title keeps the 2021 title"
+522,List of deaths due to COVID-19,name,List of deaths due to COVID-19,page renamed since 2021,"linked through current title 'List of deaths due to the COVID-19 pandemic', dcterms:title keeps the 2021 title"
+621,Pfizer-BioNTech COVID-19 vaccine,name,Pfizer-BioNTech COVID-19 vaccine,page renamed since 2021,"linked through current title 'Pfizer–BioNTech COVID-19 vaccine', dcterms:title keeps the 2021 title"
+682,Severe acute respiratory syndrome,name,Severe acute respiratory syndrome,page renamed since 2021,"linked through current title 'SARS', dcterms:title keeps the 2021 title"
+683,Severe acute respiratory syndrome coronavirus,name,Severe acute respiratory syndrome coronavirus,page renamed since 2021,"linked through current title 'SARS-CoV-1', dcterms:title keeps the 2021 title"
+717,Tedros Adhanom,name,Tedros Adhanom,page renamed since 2021,"linked through current title 'Tedros Adhanom Ghebreyesus', dcterms:title keeps the 2021 title"
+790,Variant of Concern 202012/01,name,Variant of Concern 202012/01,page renamed since 2021,"linked through current title 'SARS-CoV-2 Alpha variant', dcterms:title keeps the 2021 title"
+1525,List of epidemics,name,List of epidemics,page renamed since 2021,"linked through current title 'List of epidemics and pandemics', dcterms:title keeps the 2021 title"
+2086,501.V2 Variant,name,501.V2 Variant,page renamed since 2021,"linked through current title 'SARS-CoV-2 Beta variant', dcterms:title keeps the 2021 title"
+3399,RNA vaccine,name,RNA vaccine,page renamed since 2021,"linked through current title 'MRNA vaccine', dcterms:title keeps the 2021 title"
+3418,Solid lipid nanoparticle,name,Solid lipid nanoparticle,page renamed since 2021,"linked through current title 'Lipid-based nanoparticle', dcterms:title keeps the 2021 title"
+4248,Stephen Hahn (oncologist),name,Stephen Hahn (oncologist),page renamed since 2021,"linked through current title 'Stephen Hahn', dcterms:title keeps the 2021 title"
+4978,Bill & Melinda Gates Foundation,name,Bill & Melinda Gates Foundation,page renamed since 2021,"linked through current title 'Gates Foundation', dcterms:title keeps the 2021 title"
+7303,Herpes simplex,name,Herpes simplex,page renamed since 2021,"linked through current title 'Herpes', dcterms:title keeps the 2021 title"
+8463,Project MKUltra,name,Project MKUltra,page renamed since 2021,"linked through current title 'MKUltra', dcterms:title keeps the 2021 title"
+8584,Lysergic acid diethylamide,name,Lysergic acid diethylamide,page renamed since 2021,"linked through current title 'LSD', dcterms:title keeps the 2021 title"
+8982,Anorexia nervosa,name,Anorexia nervosa,page renamed since 2021,"linked through current title 'Anorexia', dcterms:title keeps the 2021 title"
+8994,Autism spectrum,name,Autism spectrum,page renamed since 2021,"linked through current title 'Autism', dcterms:title keeps the 2021 title"
+9004,Bulimia nervosa,name,Bulimia nervosa,page renamed since 2021,"linked through current title 'Bulimia', dcterms:title keeps the 2021 title"
+9967,Squamous cell carcinoma,name,Squamous cell carcinoma,page renamed since 2021,"linked through current title 'Squamous-cell carcinoma', dcterms:title keeps the 2021 title"
+12010,Ramesh Balwani,name,Ramesh Balwani,page renamed since 2021,"linked through current title 'Sunny Balwani', dcterms:title keeps the 2021 title"
+12400,Amyotrophic lateral sclerosis,name,Amyotrophic lateral sclerosis,page renamed since 2021,"linked through current title 'ALS', dcterms:title keeps the 2021 title"
+12627,Physician,name,Physician,page renamed since 2021,"linked through current title 'Medical doctor', dcterms:title keeps the 2021 title"
+13065,Chronic fatigue syndrome,name,Chronic fatigue syndrome,page renamed since 2021,"linked through current title 'Myalgic encephalomyelitis/chronic fatigue syndrome', dcterms:title keeps the 2021 title"
+13165,Sjögren syndrome,name,Sjögren syndrome,page renamed since 2021,"linked through current title 'Sjögren's disease', dcterms:title keeps the 2021 title"
+20393,Hyoscine,name,Hyoscine,page renamed since 2021,"linked through current title 'Scopolamine', dcterms:title keeps the 2021 title"
+30193,Ehlers–Danlos syndromes,name,Ehlers–Danlos syndromes,page renamed since 2021,"linked through current title 'Ehlers–Danlos syndrome', dcterms:title keeps the 2021 title"
+31165,Triple X syndrome,name,Triple X syndrome,page renamed since 2021,"linked through current title 'Trisomy X', dcterms:title keeps the 2021 title"
+37147,List of common misconceptions,name,List of common misconceptions,page renamed since 2021,"linked through current title 'Lists of common misconceptions', dcterms:title keeps the 2021 title"
+45820,Spinal disc herniation,name,Spinal disc herniation,page renamed since 2021,"linked through current title 'Disc herniation', dcterms:title keeps the 2021 title"
+46141,Bright's Disease,name,Bright's Disease,page renamed since 2021,"linked through current title 'Bright's disease', dcterms:title keeps the 2021 title"
+46934,Kizzmekia Corbett,name,Kizzmekia Corbett,page renamed since 2021,"linked through current title 'Kizzmekia Corbett-Helaire', dcterms:title keeps the 2021 title"
+48175,Lewy body dementias,name,Lewy body dementias,page renamed since 2021,"linked through current title 'Lewy body dementia', dcterms:title keeps the 2021 title"
+55446,Sex reassignment surgery,name,Sex reassignment surgery,page renamed since 2021,"linked through current title 'Gender-affirming surgery', dcterms:title keeps the 2021 title"
+56042,Novichok agent,name,Novichok agent,page renamed since 2021,"linked through current title 'Novichok', dcterms:title keeps the 2021 title"
+57013,Sudden infant death syndrome,name,Sudden infant death syndrome,page renamed since 2021,"linked through current title 'SIDS', dcterms:title keeps the 2021 title"
+60609,FFP standards,name,FFP standards,page renamed since 2021,"linked through current title 'European respirator standards', dcterms:title keeps the 2021 title"
+60609,FFP standards,primaryTopic,Q3297368,"looser match: item describes the FFP mask, article describes the FFP standards",kept: it is the item Wikipedia links to the page
+61984,Shyamala Gopalan,name,Shyamala Gopalan,page renamed since 2021,"linked through current title 'Shyamala Gopalan Harris', dcterms:title keeps the 2021 title"
+65452,Sex reassignment surgery (male-to-female),name,Sex reassignment surgery (male-to-female),page renamed since 2021,"linked through current title 'Feminizing surgery', dcterms:title keeps the 2021 title"
+73886,Mikhail Varshavski,name,Mikhail Varshavski,page renamed since 2021,"linked through current title 'Doctor Mike', dcterms:title keeps the 2021 title"
+74656,Heterochromia iridum,name,Heterochromia iridum,page renamed since 2021,"linked through current title 'Heterochromia', dcterms:title keeps the 2021 title"
+86046,List of youngest birth mothers,name,List of youngest birth mothers,page not found on Wikipedia,no foaf:primaryTopic
+100361,Jeffrey Zients,name,Jeffrey Zients,page renamed since 2021,"linked through current title 'Jeff Zients', dcterms:title keeps the 2021 title"
+106902,Blue balls,name,Blue balls,page renamed since 2021,"linked through current title 'Epididymal hypertension', dcterms:title keeps the 2021 title"

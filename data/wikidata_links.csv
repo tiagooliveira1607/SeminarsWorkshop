@@ -1,0 +1,1001 @@
+id,original_title,resolved_title,qid
+1,COVID-19 pandemic,COVID-19 pandemic,Q81068910
+23,Severe acute respiratory syndrome coronavirus 2,SARS-CoV-2,Q82069695
+24,Coronavirus disease 2019,COVID-19,Q84263196
+25,COVID-19 vaccine,COVID-19 vaccine,Q87719492
+28,COVID-19 pandemic in Europe,COVID-19 pandemic in Europe,Q86458103
+29,COVID-19 pandemic in Spain,COVID-19 pandemic in Spain,Q84166704
+31,COVID-19 pandemic in the United States,COVID-19 pandemic in the United States,Q83873577
+38,Misinformation related to the COVID-19 pandemic,COVID-19 misinformation,Q85173778
+41,2002–2004 SARS outbreak,2002–2004 SARS outbreak,Q834456
+68,Alex Azar,Alex Azar,Q4716651
+73,Anosmia,Anosmia,Q468433
+74,Anthony Fauci,Anthony Fauci,Q573246
+78,Appendicitis,Appendicitis,Q121041
+83,Asymptomatic,Asymptomatic,Q1707292
+91,Basic reproduction number,Basic reproduction number,Q901464
+116,COVID-19 pandemic by country and territory,COVID-19 pandemic by country and territory,Q83741704
+119,COVID-19 pandemic deaths,COVID-19 pandemic deaths,Q89901480
+128,COVID-19 pandemic in Australia,COVID-19 pandemic in Australia,Q83873548
+136,COVID-19 pandemic in Brazil,COVID-19 pandemic in Brazil,Q86597695
+142,COVID-19 pandemic in Canada,COVID-19 pandemic in Canada,Q83873580
+158,COVID-19 pandemic in France,COVID-19 pandemic in France,Q83873593
+171,COVID-19 pandemic in India,COVID-19 pandemic in India,Q84055514
+172,COVID-19 pandemic in Indonesia,COVID-19 pandemic in Indonesia,Q86913546
+175,COVID-19 pandemic in Italy,COVID-19 pandemic in Italy,Q84104992
+178,COVID-19 pandemic in Japan,COVID-19 pandemic in Japan,Q83872291
+206,COVID-19 pandemic in Mexico,COVID-19 pandemic in Mexico,Q86628344
+215,COVID-19 pandemic in New York (state),COVID-19 pandemic in New York (state),Q87414741
+216,COVID-19 pandemic in New Zealand,COVID-19 pandemic in New Zealand,Q87250803
+220,COVID-19 pandemic in North Korea,COVID-19 pandemic in North Korea,Q86675924
+223,COVID-19 pandemic in Pakistan,COVID-19 pandemic in Pakistan,Q87652000
+228,COVID-19 pandemic in Russia,COVID-19 pandemic in Russia,Q84098939
+245,COVID-19 pandemic in South Africa,COVID-19 pandemic in South Africa,Q87243915
+247,COVID-19 pandemic in South Korea,COVID-19 pandemic in South Korea,Q83872398
+252,COVID-19 pandemic in Sweden,COVID-19 pandemic in Sweden,Q84081576
+276,COVID-19 pandemic in mainland China,COVID-19 pandemic in mainland China,Q83872271
+287,COVID-19 pandemic in the United Kingdom,COVID-19 pandemic in the United Kingdom,Q84167106
+292,COVID-19 testing,COVID-19 testing,Q86901049
+303,Centers for Disease Control and Prevention,Centers for Disease Control and Prevention,Q583725
+319,Common cold,Common cold,Q12125
+330,CoronaVac,CoronaVac,Q97154233
+331,Coronavirus,Coronavirus,Q57751738
+365,Economic impact of the COVID-19 pandemic,Economic impact of the COVID-19 pandemic,Q96175652
+372,Emergency use authorization,Emergency use authorization,Q5370662
+403,Fentanyl,Fentanyl,Q407541
+411,Food and Drug Administration,Food and Drug Administration,Q204711
+415,Gam-COVID-Vac,Sputnik V COVID-19 vaccine,Q98270627
+439,HIV/AIDS,HIV/AIDS,Q12199
+445,Health care,Health care,Q31207
+462,Hypoxia (medical),Hypoxia (medicine),Q105688
+471,Impact of the COVID-19 pandemic on education,Impact of the COVID-19 pandemic on education,Q87760968
+487,Influenza,Influenza,Q2840
+492,Intensive care unit,Intensive care unit,Q5094647
+518,Li Wenliang,Li Wenliang,Q84497471
+522,List of deaths due to COVID-19,List of deaths due to the COVID-19 pandemic,Q88027839
+530,Long COVID,Long COVID,Q100732653
+538,Measles,Measles,Q79793
+545,Methamphetamine,Methamphetamine,Q44909815
+557,Moderna COVID-19 vaccine,Moderna COVID-19 vaccine,Q87775025
+592,Obesity,Obesity,Q12174
+604,Oxford–AstraZeneca COVID-19 vaccine,Oxford–AstraZeneca COVID-19 vaccine,Q95042269
+611,Pandemic,Pandemic,Q12184
+621,Pfizer-BioNTech COVID-19 vaccine,Pfizer–BioNTech COVID-19 vaccine,Q97154240
+622,Phases of clinical research,Phases of clinical research,Q7180990
+624,Pneumonia,Pneumonia,Q12192
+680,Sensitivity and specificity,Sensitivity and specificity,Q3808900
+682,Severe acute respiratory syndrome,SARS,Q103177
+683,Severe acute respiratory syndrome coronavirus,SARS-CoV-1,Q85438966
+684,Sexually transmitted infection,Sexually transmitted infection,Q12198
+709,Stroke,Stroke,Q12202
+717,Tedros Adhanom,Tedros Adhanom Ghebreyesus,Q16196017
+727,Timeline of the COVID-19 pandemic,Timeline of the COVID-19 pandemic,Q83493517
+728,Timeline of the COVID-19 pandemic in 2019,Timeline of the COVID-19 pandemic in 2019,Q92601059
+790,Variant of Concern 202012/01,SARS-CoV-2 Alpha variant,Q104376647
+792,Ventilator,Ventilator,Q813243
+798,Virus,Virus,Q808
+807,World Health Organization,World Health Organization,Q7817
+849,COVID-19 community quarantines in the Philippines,COVID-19 community quarantines in the Philippines,Q90127645
+884,COVID-19 pandemic in California,COVID-19 pandemic in California,Q87455852
+911,COVID-19 pandemic in Florida,COVID-19 pandemic in Florida,Q87742103
+918,COVID-19 pandemic in Germany,COVID-19 pandemic in Germany,Q83889294
+931,COVID-19 pandemic in Hungary,COVID-19 pandemic in Hungary,Q87119811
+991,COVID-19 pandemic in Ohio,COVID-19 pandemic in Ohio,Q87743873
+994,COVID-19 pandemic in Ontario,COVID-19 pandemic in Ontario,Q88082830
+1004,COVID-19 pandemic in Poland,COVID-19 pandemic in Poland,Q87250695
+1042,COVID-19 pandemic in Turkey,COVID-19 pandemic in Turkey,Q87473205
+1088,COVID-19 pandemic in the Philippines,COVID-19 pandemic in the Philippines,Q84055544
+1091,COVID-19 pandemic in the Republic of Ireland,COVID-19 pandemic in the Republic of Ireland,Q87186365
+1124,Chris Whitty,Chris Whitty,Q56450896
+1138,Deborah Birx,Deborah Birx,Q24239052
+1153,Extracorporeal membrane oxygenation,Extracorporeal membrane oxygenation,Q1385195
+1167,Great Barrington Declaration,Great Barrington Declaration,Q100152858
+1182,Impact of the COVID-19 pandemic on cinema,Impact of the COVID-19 pandemic on cinema,Q87625385
+1242,List of films impacted by the COVID-19 pandemic,List of films impacted by the COVID-19 pandemic,Q98078067
+1252,Moncef Slaoui,Moncef Slaoui,Q88965331
+1254,N95 respirator,N95 respirator,Q17231052
+1276,Operation Warp Speed,Operation Warp Speed,Q94698319
+1299,Scott Atlas,Scott Atlas,Q96017356
+1315,Theresa Tam,Theresa Tam,Q33103785
+1346,Timeline of the COVID-19 pandemic in the United Kingdom (January–June 2020),Timeline of the COVID-19 pandemic in the United Kingdom (January–June 2020),Q104844206
+1348,Timeline of the COVID-19 pandemic in the United States,Timeline of the COVID-19 pandemic in the United States,Q87952372
+1422,2009 swine flu pandemic,2009 swine flu pandemic,Q101452
+1449,Alexander Fleming,Alexander Fleming,Q37064
+1460,Black Death,Black Death,Q42005
+1479,Edward Jenner,Edward Jenner,Q40852
+1482,Epidemic,Epidemic,Q44512
+1483,Epidemiology of HIV/AIDS,Epidemiology of HIV/AIDS,Q3077789
+1496,Great Plague of London,Great Plague of London,Q917048
+1503,History of HIV/AIDS,History of HIV/AIDS,Q2081121
+1505,History of polio,History of polio,Q3137295
+1511,Hong Kong flu,Hong Kong flu,Q1069785
+1522,Jonas Salk,Jonas Salk,Q200101
+1525,List of epidemics,List of epidemics and pandemics,Q4254860
+1527,Louis Pasteur,Louis Pasteur,Q529
+1531,Maurice Hilleman,Maurice Hilleman,Q983898
+1548,Plague of Justinian,Plague of Justinian,Q821711
+1564,Spanish flu,Spanish flu,Q178275
+1566,Sweating sickness,Sweating sickness,Q920766
+1946,Quarantine,Quarantine,Q182899
+2086,501.V2 Variant,SARS-CoV-2 Beta variant,Q104400171
+2097,Antibody,Antibody,Q79460
+2103,Arrhythmia,Arrhythmia,Q189331
+2104,Asthma,Asthma,Q35869
+2105,Atrial fibrillation,Atrial fibrillation,Q815819
+2121,CT scan,CT scan,Q32566
+2123,Cardiovascular disease,Cardiovascular disease,Q389735
+2129,Chronic obstructive pulmonary disease,Chronic obstructive pulmonary disease,Q199804
+2135,Comorbidity,Comorbidity,Q1414874
+2140,Corticosteroid,Corticosteroid,Q210420
+2144,Cystic fibrosis,Cystic fibrosis,Q178194
+2146,Cytokine storm,Cytokine storm,Q1076369
+2148,Diabetes,Diabetes,Q12206
+2153,Disease,Disease,Q12136
+2161,Encephalitis,Encephalitis,Q199615
+2165,Ethanol,Ethanol,Q153
+2179,Genetics,Genetics,Q7162
+2186,Guillain–Barré syndrome,Guillain–Barré syndrome,Q205214
+2196,Hydroxychloroquine,Hydroxychloroquine,Q421094
+2198,Hypertension,Hypertension,Q41861
+2209,Inflammation,Inflammation,Q101991
+2221,Kawasaki disease,Kawasaki disease,Q265936
+2223,Kidney failure,Kidney failure,Q476921
+2248,Monoclonal antibody,Monoclonal antibody,Q422248
+2251,Mortality rate,Mortality rate,Q58702
+2253,Myocardial infarction,Myocardial infarction,Q12152
+2254,Myocarditis,Myocarditis,Q186235
+2257,National Health Service,National Health Service,Q918396
+2269,Palliative care,Palliative care,Q29483
+2272,Pericarditis,Pericarditis,Q501561
+2284,Pulmonary embolism,Pulmonary embolism,Q220570
+2285,Pulmonary fibrosis,Pulmonary fibrosis,Q32446
+2292,Remdesivir,Remdesivir,Q28209496
+2303,Septic shock,Septic shock,Q1765564
+2310,Sodium hypochlorite,Sodium hypochlorite,Q407204
+2328,Tuberculosis,Tuberculosis,Q12204
+2331,Type 2 diabetes,Type 2 diabetes,Q3025883
+2336,Vaccine,Vaccine,Q134808
+2346,Vitamin D deficiency,Vitamin D deficiency,Q4138762
+2360,Bronchitis,Bronchitis,Q173022
+2363,Croup,Croup,Q836356
+2366,Epiglottitis,Epiglottitis,Q1347065
+2383,Nasal septum deviation,Nasal septum deviation,Q2271880
+2392,Pharyngitis,Pharyngitis,Q2085267
+2399,Sinusitis,Sinusitis,Q183344
+2403,Tonsillitis,Tonsillitis,Q186470
+2436,Cervical cancer,Cervical cancer,Q160105
+2465,Gastroenteritis,Gastroenteritis,Q156103
+2467,HIV,HIV,Q15787
+2474,Hepatitis B,Hepatitis B,Q6853
+2476,Hepatitis C,Hepatitis C,Q154869
+2482,Herpes simplex virus,Herpes simplex virus,Q655331
+2484,Hodgkin lymphoma,Hodgkin lymphoma,Q209369
+2503,Infection,Infection,Q166231
+2504,Infectious mononucleosis,Infectious mononucleosis,Q207367
+2516,Lobar pneumonia,Lobar pneumonia,Q6663548
+2532,Mumps,Mumps,Q176741
+2546,Pancreatitis,Pancreatitis,Q1527888
+2555,Pleurisy,Pleurisy,Q55998
+2561,Polio,Polio,Q12195
+2567,Pulmonary edema,Pulmonary edema,Q857667
+2571,Rabies,Rabies,Q39222
+2579,Sarcoidosis,Sarcoidosis,Q193894
+2651,1976 swine flu outbreak,1976 swine flu outbreak,Q4577426
+2695,Antibiotic,Antibiotic,Q12187
+2707,Arsenic,Arsenic,Q871
+2709,Aspirin,Aspirin,Q18216
+2720,Ayurveda,Ayurveda,Q132325
+2766,Bubonic plague,Bubonic plague,Q217519
+2787,Cholera,Cholera,Q12090
+2802,Dengue fever,Dengue fever,Q30953
+2806,Diphtheria,Diphtheria,Q134649
+2816,Edema,Edema,Q152234
+2822,Epidemiology,Epidemiology,Q133805
+2907,Infant,Infant,Q998
+2913,Influenza A virus subtype H1N1,Influenza A virus subtype H1N1,Q161393
+2939,Influenza vaccine,Influenza vaccine,Q383260
+2991,Malnutrition,Malnutrition,Q12167
+3053,Pandemrix,Pandemrix,Q1353540
+3068,Plague (disease),Plague (disease),Q133780
+3078,Quinine,Quinine,Q189522
+3166,Typhus,Typhus,Q160649
+3199,Yellow fever,Yellow fever,Q154874
+3240,Antibody-dependent enhancement,Antibody-dependent enhancement,Q1662341
+3242,Antigen,Antigen,Q103537
+3247,BCG vaccine,BCG vaccine,Q798309
+3251,BioNTech,BioNTech,Q30256699
+3350,Malaria,Malaria,Q12156
+3388,Polio vaccine,Polio vaccine,Q1519099
+3399,RNA vaccine,MRNA vaccine,Q85795487
+3418,Solid lipid nanoparticle,Lipid-based nanoparticle,Q96695068
+3435,Typhoid fever,Typhoid fever,Q83319
+3445,Vaccine hesitancy,Vaccine hesitancy,Q56641686
+3484,Inoculation,Inoculation,Q1664296
+3491,MMR vaccine,MMR vaccine,Q908104
+3513,Smallpox vaccine,Smallpox vaccine,Q1037810
+3523,Vaccination,Vaccination,Q192995
+3683,Ben Carson,Ben Carson,Q816459
+3731,Christine Grady,Christine Grady,Q61799788
+3741,Cytokine,Cytokine,Q212354
+3759,Doctor of Medicine,Doctor of Medicine,Q913404
+3776,Ebola,Ebola,Q51993
+3955,Jerome Adams,Jerome Adams,Q31213302
+4132,PubMed,PubMed,Q180686
+4148,Residency (medicine),Residency (medicine),Q256698
+4184,Robert R. Redfield,Robert R. Redfield,Q7349114
+4248,Stephen Hahn (oncologist),Stephen Hahn,Q7609399
+4424,Intravenous therapy,Intravenous therapy,Q640448
+4439,Pathogen,Pathogen,Q170065
+4458,Stem cell,Stem cell,Q48196
+4475,Tuskegee Syphilis Study,Tuskegee Syphilis Study,Q1420011
+4542,Henrietta Lacks,Henrietta Lacks,Q1647793
+4553,Jack Kevorkian,Jack Kevorkian,Q46636
+4585,Nazi human experimentation,Nazi human experimentation,Q31896
+4586,Neurosyphilis,Neurosyphilis,Q7888578
+4587,Nuremberg Code,Nuremberg Code,Q697474
+4590,Pathology,Pathology,Q7208
+4591,Penicillin,Penicillin,Q12190
+4627,Terri Schiavo case,Terri Schiavo case,Q110763745
+4649,United States Department of Health and Human Services,United States Department of Health and Human Services,Q942326
+4723,Diarrhea,Diarrhea,Q40878
+4747,Fever,Fever,Q38933
+4761,Hepatitis,Hepatitis,Q131742
+4791,Multiple sclerosis,Multiple sclerosis,Q8277
+4839,Rhinovirus,Rhinovirus,Q1351647
+4978,Bill & Melinda Gates Foundation,Gates Foundation,Q655286
+4985,COVID-19 lockdowns,COVID-19 lockdowns,Q87866152
+5016,Dialysis,Dialysis,Q47537646
+5128,Statistics of the COVID-19 pandemic in the United States,Statistics of the COVID-19 pandemic in the United States,Q103852000
+5162,United States influenza statistics by flu season,United States influenza statistics by flu season,Q94983075
+5617,United States Public Health Service Commissioned Corps,United States Public Health Service Commissioned Corps,Q1632308
+5650,Ivermectin,Ivermectin,Q415178
+5705,Alcohol (drug),Alcohol (drug),Q47146337
+5716,Alprazolam,Alprazolam,Q319877
+5744,Ataxia,Ataxia,Q213373
+5745,Atropine,Atropine,Q26272
+5759,Benzene,Benzene,Q2270
+5762,Benzodiazepine,Benzodiazepine,Q83871
+5781,Breastfeeding,Breastfeeding,Q174876
+5833,Chlordiazepoxide,Chlordiazepoxide,Q178566
+5840,Chloroform,Chloroform,Q172275
+5842,Cholesterol,Cholesterol,Q43656
+5853,Clonazepam,Clonazepam,Q407988
+5860,Cocaine,Cocaine,Q41576
+5861,Codeine,Codeine,Q174723
+5886,Dextromethorphan,Dextromethorphan,Q407781
+5967,Fluoxetine,Fluoxetine,Q422244
+5976,Furosemide,Furosemide,Q388801
+5988,Ginkgo biloba,Ginkgo biloba,Q43284
+6040,Kava,Kava,Q161067
+6043,Ketamine,Ketamine,Q243547
+6064,Lorazepam,Lorazepam,Q408265
+6106,Metronidazole,Metronidazole,Q169569
+6110,Midazolam,Midazolam,Q423071
+6122,Morphine,Morphine,Q81225
+6177,Opioid,Opioid,Q427523
+6197,Pentobarbital,Pentobarbital,Q409632
+6231,Pregnancy,Pregnancy,Q11995
+6243,Progesterone,Progesterone,Q26963
+6249,Propofol,Propofol,Q422740
+6352,Testosterone,Testosterone,Q1318776
+6355,Tetrahydrocannabinol,Tetrahydrocannabinol,Q190067
+6377,Topiramate,Topiramate,Q221174
+6422,Zolpidem,Zolpidem,Q218842
+6556,Bupropion,Bupropion,Q834280
+6566,Calcium,Calcium,Q706
+6580,Clopidogrel,Clopidogrel,Q410237
+6682,Methotrexate,Methotrexate,Q422232
+6693,Nicotine,Nicotine,Q28086552
+6713,Phencyclidine,Phencyclidine,Q407324
+6736,Quercetin,Quercetin,Q409478
+6781,Tramadol,Tramadol,Q407592
+6974,Acne,Acne,Q79928
+7001,Bacteria,Bacteria,Q10876
+7084,Gangrene,Gangrene,Q168805
+7092,Germ theory of disease,Germ theory of disease,Q1425837
+7130,Leprosy,Leprosy,Q36956
+7157,Necrosis,Necrosis,Q178069
+7159,Neoplasm,Neoplasm,Q1216998
+7183,Plague doctor,Plague doctor,Q2346290
+7188,Psoriasis,Psoriasis,Q179945
+7210,Smallpox,Smallpox,Q12214
+7237,Vomiting,Vomiting,Q127076
+7238,Waldemar Haffkine,Waldemar Haffkine,Q2142351
+7248,Bell's palsy,Bell's palsy,Q1135338
+7254,Acupuncture,Acupuncture,Q121713
+7267,Carpal tunnel syndrome,Carpal tunnel syndrome,Q332293
+7303,Herpes simplex,Herpes,Q6473911
+7319,Lyme disease,Lyme disease,Q201989
+7321,Meningitis,Meningitis,Q48143
+7332,Myasthenia gravis,Myasthenia gravis,Q8285
+7340,Otorhinolaryngology,Otorhinolaryngology,Q189553
+7346,Peripheral neuropathy,Peripheral neuropathy,Q945238
+7354,Prednisone,Prednisone,Q424972
+7357,Ptosis (eyelid),Ptosis (eyelid),Q622427
+7379,Tinnitus,Tinnitus,Q192309
+7394,Sexual intercourse,Sexual intercourse,Q5873
+7399,Abortion,Abortion,Q8452
+7453,Blood pressure,Blood pressure,Q82642
+7456,Botulinum toxin,Botulinum toxin,Q208413
+7467,Cancer,Cancer,Q12078
+7503,Condom,Condom,Q14076
+7527,DSM-5,DSM-5,Q3064664
+7531,Depression (mood),Depression (mood),Q4340209
+7534,Diagnostic and Statistical Manual of Mental Disorders,Diagnostic and Statistical Manual of Mental Disorders,Q201561
+7557,Emasculation,Emasculation,Q1345015
+7560,Erectile dysfunction,Erectile dysfunction,Q184674
+7627,Gonorrhea,Gonorrhea,Q101896
+7650,Hormone,Hormone,Q11364
+7666,Hypersexuality,Hypersexuality,Q267907
+7671,Hysterectomy,Hysterectomy,Q550675
+7686,Intersex,Intersex,Q1097630
+7767,Menstruation,Menstruation,Q12171
+7818,Paraphilia,Paraphilia,Q178059
+7820,Parasitism,Parasitism,Q186517
+7860,Puberty,Puberty,Q101065
+7864,Rape,Rape,Q47092
+7878,Rheumatoid arthritis,Rheumatoid arthritis,Q187255
+7901,Selective serotonin reuptake inhibitor,Selective serotonin reuptake inhibitor,Q334477
+7961,Sexual reproduction,Sexual reproduction,Q182353
+8029,Surrogacy,Surrogacy,Q334645
+8065,Vaginismus,Vaginismus,Q1128431
+8092,XY sex-determination system,XY sex-determination system,Q1604486
+8119,Tasuku Honjo,Tasuku Honjo,Q2395341
+8463,Project MKUltra,MKUltra,Q815614
+8480,Amphetamine,Amphetamine,Q179452
+8484,Anxiety,Anxiety,Q154430
+8509,Cannabis,Cannabis,Q79817
+8529,Electroconvulsive therapy,Electroconvulsive therapy,Q131543
+8556,Heroin,Heroin,Q60168
+8584,Lysergic acid diethylamide,LSD,Q23118
+8628,Mustard gas,Mustard gas,Q81166
+8675,Psychoactive drug,Psychoactive drug,Q3706669
+8690,Sarin,Sarin,Q187695
+8734,Unethical human experimentation in the United States,Unethical human experimentation in the United States,Q1111171
+8747,Vivisection,Vivisection,Q259567
+8958,Borderline personality disorder,Borderline personality disorder,Q208166
+8976,Agoraphobia,Agoraphobia,Q174589
+8979,Amitriptyline,Amitriptyline,Q58397
+8982,Anorexia nervosa,Anorexia,Q131749
+8985,Antisocial personality disorder,Antisocial personality disorder,Q118418
+8986,Anxiety disorder,Anxiety disorder,Q544006
+8988,Aripiprazole,Aripiprazole,Q411188
+8990,Attention deficit hyperactivity disorder,Attention deficit hyperactivity disorder,Q181923
+8994,Autism spectrum,Autism,Q38404
+8996,Avoidant personality disorder,Avoidant personality disorder,Q509122
+9000,Bipolar II disorder,Bipolar II disorder,Q4086956
+9002,Bipolar disorder,Bipolar disorder,Q131755
+9004,Bulimia nervosa,Bulimia,Q64513386
+9008,Child abuse,Child abuse,Q167191
+9016,Cognitive behavioral therapy,Cognitive behavioral therapy,Q1147152
+9019,Complex post-traumatic stress disorder,Complex post-traumatic stress disorder,Q477502
+9050,Dysthymia,Dysthymia,Q427810
+9064,Estrogen,Estrogen,Q277954
+9065,Euphoria,Euphoria,Q203994
+9075,Generalized anxiety disorder,Generalized anxiety disorder,Q845224
+9084,Hallucination,Hallucination,Q130741
+9085,Haloperidol,Haloperidol,Q251347
+9089,Hippocrates,Hippocrates,Q5264
+9090,Histrionic personality disorder,Histrionic personality disorder,Q845787
+9091,Homeostasis,Homeostasis,Q103191
+9114,Lamotrigine,Lamotrigine,Q410346
+9124,Major depressive disorder,Major depressive disorder,Q42844
+9127,Mania,Mania,Q185935
+9147,Narcissistic personality disorder,Narcissistic personality disorder,Q1060310
+9156,Neurosis,Neurosis,Q181032
+9161,Olanzapine,Olanzapine,Q201872
+9177,Personality disorder,Personality disorder,Q270673
+9181,Placebo,Placebo,Q269829
+9184,Post-traumatic stress disorder,Post-traumatic stress disorder,Q202387
+9199,Psychopathy,Psychopathy,Q366886
+9200,Psychosis,Psychosis,Q170082
+9202,Psychotherapy,Psychotherapy,Q183257
+9204,Quetiapine,Quetiapine,Q408535
+9210,Schizoid personality disorder,Schizoid personality disorder,Q498237
+9211,Schizophrenia,Schizophrenia,Q41112
+9216,Self-harm,Self-harm,Q622527
+9236,Substance abuse,Substance abuse,Q3184856
+9239,Suicidal ideation,Suicidal ideation,Q944142
+9240,Suicide,Suicide,Q10737
+9309,Potassium chloride,Potassium chloride,Q184630
+9322,Crohn's disease,Crohn's disease,Q1472
+9338,Abdominal pain,Abdominal pain,Q183425
+9341,Abscess,Abscess,Q164655
+9373,Anemia,Anemia,Q5445
+9380,Ankylosing spondylitis,Ankylosing spondylitis,Q52849
+9388,Aphthous stomatitis,Aphthous stomatitis,Q189956
+9390,Arthritis,Arthritis,Q170990
+9395,Autoimmune disease,Autoimmune disease,Q8084905
+9403,Barrett's esophagus,Barrett's esophagus,Q808892
+9471,Cirrhosis,Cirrhosis,Q147778
+9476,Coeliac disease,Coeliac disease,Q11088
+9478,Colitis,Colitis,Q2453464
+9481,Colonoscopy,Colonoscopy,Q840387
+9487,Complete blood count,Complete blood count,Q886518
+9494,Constipation,Constipation,Q178436
+9540,Diverticulitis,Diverticulitis,Q1066061
+9542,Doxycycline,Doxycycline,Q422442
+9593,Fistula,Fistula,Q189470
+9594,Flatulence,Flatulence,Q160184
+9608,Gallstone,Gallstone,Q7069348
+9613,Gastritis,Gastritis,Q183130
+9617,Gastroesophageal reflux disease,Gastroesophageal reflux disease,Q223591
+9641,Granuloma,Granuloma,Q1129338
+9654,Hemorrhoid,Hemorrhoid,Q41478
+9663,Hernia,Hernia,Q133076
+9699,Inguinal hernia,Inguinal hernia,Q1144039
+9717,Irritable bowel syndrome,Irritable bowel syndrome,Q838966
+9719,Isotretinoin,Isotretinoin,Q287029
+9736,Life expectancy,Life expectancy,Q188419
+9760,Magnetic resonance imaging,Magnetic resonance imaging,Q161238
+9776,Medication,Medication,Q12140
+9793,Microorganism,Microorganism,Q39833
+9800,Molluscum contagiosum,Molluscum contagiosum,Q659584
+9805,Mouth ulcer,Mouth ulcer,Q3245680
+9817,Nail clubbing,Nail clubbing,Q1340669
+9830,Nonsteroidal anti-inflammatory drug,Nonsteroidal anti-inflammatory drug,Q188724
+9856,Osteoporosis,Osteoporosis,Q165328
+9872,Parkinson's disease,Parkinson's disease,Q11085
+9881,Pericoronitis,Pericoronitis,Q946882
+9888,Peritonitis,Peritonitis,Q223102
+9967,Squamous cell carcinoma,Squamous-cell carcinoma,Q681817
+9993,Thalidomide,Thalidomide,Q203174
+10024,Ulcerative colitis,Ulcerative colitis,Q1477
+10039,Vitamin B12,Vitamin B12,Q187706
+10078,Lymphoma,Lymphoma,Q208414
+10174,Uğur Şahin,Uğur Şahin,Q2505089
+10180,Asperger syndrome,Asperger syndrome,Q161790
+10187,Alexithymia,Alexithymia,Q1129046
+10189,Alzheimer's disease,Alzheimer's disease,Q11081
+10197,Autism,Autism,Q38404
+10212,Birth defect,Birth defect,Q727096
+10213,Body dysmorphic disorder,Body dysmorphic disorder,Q844590
+10215,Bullying,Bullying,Q240126
+10217,Catatonia,Catatonia,Q501571
+10237,Creutzfeldt–Jakob disease,Creutzfeldt–Jakob disease,Q49989
+10241,Dementia,Dementia,Q83030
+10252,Dissociative identity disorder,Dissociative identity disorder,Q18657
+10253,Dopamine,Dopamine,Q170304
+10254,Drug overdose,Drug overdose,Q3505252
+10266,Epilepsy,Epilepsy,Q41571
+10280,Fight-or-flight response,Fight-or-flight response,Q1640582
+10283,Fragile X syndrome,Fragile X syndrome,Q221472
+10284,Frontotemporal dementia,Frontotemporal dementia,Q18592
+10289,Gender dysphoria,Gender dysphoria,Q1049021
+10305,Huntington's disease,Huntington's disease,Q190564
+10311,Insomnia,Insomnia,Q1869874
+10312,Intellectual disability,Intellectual disability,Q183560
+10333,Mental disorder,Mental disorder,Q12135
+10336,Methylphenidate,Methylphenidate,Q422112
+10348,Neurodiversity,Neurodiversity,Q2915349
+10355,Obsessive–compulsive disorder,Obsessive–compulsive disorder,Q178190
+10358,Oppositional defiant disorder,Oppositional defiant disorder,Q1328833
+10364,Panic attack,Panic attack,Q696490
+10378,Physical therapy,Physical therapy,Q186005
+10382,Postpartum depression,Postpartum depression,Q935129
+10405,Risperidone,Risperidone,Q412443
+10408,Savant syndrome,Savant syndrome,Q467265
+10409,Schizoaffective disorder,Schizoaffective disorder,Q834047
+10421,Sertraline,Sertraline,Q407617
+10425,Simon Baron-Cohen,Simon Baron-Cohen,Q918343
+10463,Tourette syndrome,Tourette syndrome,Q191779
+10465,Trichotillomania,Trichotillomania,Q608259
+10486,MRC-5,MRC-5,Q3273166
+10494,Use of fetal tissue in vaccine development,Use of fetal tissue in vaccine development,Q48815960
+10516,Breast cancer,Breast cancer,Q128581
+10525,Esophageal cancer,Esophageal cancer,Q372701
+10540,Lung cancer,Lung cancer,Q47912
+10542,Medicine,Medicine,Q11190
+10547,Oncology,Oncology,Q162555
+10585,Akathisia,Akathisia,Q416417
+10590,Anhedonia,Anhedonia,Q545365
+10594,Antipsychotic,Antipsychotic,Q208144
+10630,Cannabis (drug),Cannabis (drug),Q2845
+10632,Cardiac arrest,Cardiac arrest,Q202837
+10633,Cardiomyopathy,Cardiomyopathy,Q847583
+10642,Circadian rhythm,Circadian rhythm,Q208353
+10664,DiGeorge syndrome,DiGeorge syndrome,Q525642
+10666,Disability,Disability,Q12131
+10696,Exercise,Exercise,Q219067
+10730,Hyperthyroidism,Hyperthyroidism,Q16499
+10731,Hypoglycemia,Hypoglycemia,Q202758
+10733,Hypothyroidism,Hypothyroidism,Q16501
+10741,Insulin,Insulin,Q50265665
+10766,Memory,Memory,Q492
+10786,Neurotransmitter,Neurotransmitter,Q162657
+10799,Perception,Perception,Q160402
+10845,Seizure,Seizure,Q6279182
+10876,Tachycardia,Tachycardia,Q209583
+10878,Tardive dyskinesia,Tardive dyskinesia,Q1546328
+10955,Anthrax,Anthrax,Q129104
+10979,Chickenpox,Chickenpox,Q44727
+10999,Dysentery,Dysentery,Q129279
+11023,"Hand, foot, and mouth disease","Hand, foot, and mouth disease",Q652744
+11043,Kuru (disease),Kuru (disease),Q274615
+11047,Leptospirosis,Leptospirosis,Q155098
+11143,Scarlet fever,Scarlet fever,Q180266
+11174,Variant Creutzfeldt–Jakob disease,Variant Creutzfeldt–Jakob disease,Q2323502
+11290,Humorism,Humorism,Q5782572
+11300,Mary Mallon,Mary Mallon,Q238948
+11335,Radium Girls,Radium Girls,Q1128589
+11410,Alcoholism,Alcoholism,Q15326
+11530,Heart,Heart,Q1072
+11629,Paronychia,Paronychia,Q3896379
+11678,Strain (biology),Strain (biology),Q855769
+11748,Amoxicillin,Amoxicillin,Q201928
+11757,Azithromycin,Azithromycin,Q165399
+11778,Chemotherapy,Chemotherapy,Q974135
+11790,Clindamycin,Clindamycin,Q422273
+11822,Heart failure,Heart failure,Q181754
+11847,Legionnaires' disease,Legionnaires' disease,Q154882
+11858,Maimonides,Maimonides,Q127398
+11860,Metastasis,Metastasis,Q181876
+11861,Methicillin-resistant Staphylococcus aureus,Methicillin-resistant Staphylococcus aureus,Q595158
+11899,Pseudomonas aeruginosa,Pseudomonas aeruginosa,Q31856
+11902,Pulse oximetry,Pulse oximetry,Q1140495
+11909,Sepsis,Sepsis,Q183134
+11911,Shortness of breath,Shortness of breath,Q188008
+11912,Sickle cell disease,Sickle cell disease,Q185034
+11913,Staphylococcus aureus,Staphylococcus aureus,Q188121
+11928,Vitamin A,Vitamin A,Q18225
+11929,Vitamin C,Vitamin C,Q199678
+11940,Elizabeth Holmes,Elizabeth Holmes,Q17503525
+12010,Ramesh Balwani,Sunny Balwani,Q50825723
+12034,Theranos,Theranos,Q16956307
+12113,Bovine spongiform encephalopathy,Bovine spongiform encephalopathy,Q154666
+12128,Coagulation,Coagulation,Q179217
+12132,Conjunctivitis,Conjunctivitis,Q167844
+12220,Impetigo,Impetigo,Q28971
+12278,Osteomyelitis,Osteomyelitis,Q938983
+12324,Rubella,Rubella,Q155857
+12331,Shingles,Shingles,Q182155
+12378,Wart,Wart,Q101971
+12400,Amyotrophic lateral sclerosis,ALS,Q206901
+12439,Baclofen,Baclofen,Q413717
+12459,Cerebral edema,Cerebral edema,Q979168
+12467,Chronic traumatic encephalopathy,Chronic traumatic encephalopathy,Q5114004
+12479,DDT,DDT,Q163648
+12481,Dementia with Lewy bodies,Dementia with Lewy bodies,Q101245788
+12519,Gabapentin,Gabapentin,Q410352
+12538,Hydrocephalus,Hydrocephalus,Q193003
+12584,Migraine,Migraine,Q133823
+12627,Physician,Medical doctor,Q39631
+12633,Pregabalin,Pregabalin,Q412174
+12636,Prion,Prion,Q47051
+12644,Restless legs syndrome,Restless legs syndrome,Q916280
+12697,Tizanidine,Tizanidine,Q423538
+12705,Transient ischemic attack,Transient ischemic attack,Q593958
+13036,Fibromyalgia,Fibromyalgia,Q540571
+13060,Buprenorphine,Buprenorphine,Q407721
+13065,Chronic fatigue syndrome,Myalgic encephalomyelitis/chronic fatigue syndrome,Q209733
+13083,Duloxetine,Duloxetine,Q411932
+13099,Hydrocodone,Hydrocodone,Q411441
+13110,Lidocaine,Lidocaine,Q216935
+13120,Monoamine oxidase inhibitor,Monoamine oxidase inhibitor,Q410954
+13139,Osteoarthritis,Osteoarthritis,Q62736
+13141,Oxycodone,Oxycodone,Q407535
+13143,Paracetamol,Paracetamol,Q57055
+13144,Paresthesia,Paresthesia,Q769220
+13155,Rhabdomyolysis,Rhabdomyolysis,Q917069
+13159,Scleroderma,Scleroderma,Q958797
+13165,Sjögren syndrome,Sjögren's disease,Q335555
+13224,Coronary artery disease,Coronary artery disease,Q844935
+13240,Dextroamphetamine,Dextroamphetamine,Q1706418
+13245,Electroencephalography,Electroencephalography,Q179965
+13248,Escitalopram,Escitalopram,Q423757
+13298,Levothyroxine,Levothyroxine,Q773449
+13303,Lithium (medication),Lithium (medication),Q152763
+13338,Porphyria,Porphyria,Q271759
+13364,Socrates,Socrates,Q913
+13378,Thiamine deficiency,Thiamine deficiency,Q184084
+13382,Valproate,Valproate,Q240642
+13384,Vitamin B12 deficiency,Vitamin B12 deficiency,Q3234995
+13563,Colorectal cancer,Colorectal cancer,Q188874
+13680,Gynecomastia,Gynecomastia,Q339221
+13684,Heparin,Heparin,Q190016
+13754,Melanoma,Melanoma,Q180614
+13795,Multiple myeloma,Multiple myeloma,Q467635
+13916,Spironolactone,Spironolactone,Q422188
+13923,Stevens–Johnson syndrome,Stevens–Johnson syndrome,Q1053948
+14195,Lateral flow test,Lateral flow test,Q16939311
+14339,Sigmund Freud,Sigmund Freud,Q9215
+14365,Analgesic,Analgesic,Q173235
+14378,Aphasia,Aphasia,Q2836
+14404,Carl Jung,Carl Jung,Q41532
+14409,Cerebral palsy,Cerebral palsy,Q210427
+14425,Consciousness,Consciousness,Q7087
+14584,Hyperthymesia,Hyperthymesia,Q45320
+14790,Psychoanalysis,Psychoanalysis,Q41630
+15339,Marfan syndrome,Marfan syndrome,Q208562
+15356,Aneurysm,Aneurysm,Q189389
+15363,Aortic dissection,Aortic dissection,Q594660
+15392,Cataract,Cataract,Q127724
+15428,Dilated cardiomyopathy,Dilated cardiomyopathy,Q283656
+15431,Dominance (genetics),Dominance (genetics),Q12360908
+15441,Dysautonomia,Dysautonomia,Q620639
+15486,Glaucoma,Glaucoma,Q159701
+15494,Heart rate,Heart rate,Q1073121
+15507,Hypertrophic cardiomyopathy,Hypertrophic cardiomyopathy,Q1364270
+15555,Losartan,Losartan,Q410074
+15566,Metoprolol,Metoprolol,Q409468
+15613,Propranolol,Propranolol,Q423364
+15624,Scoliosis,Scoliosis,Q174857
+15632,Sleep apnea,Sleep apnea,Q213600
+15642,Strabismus,Strabismus,Q179951
+15653,Turner syndrome,Turner syndrome,Q202849
+15662,X-ray,X-ray,Q34777
+15668,Synesthesia,Synesthesia,Q13258
+15721,Epigenetics,Epigenetics,Q26939
+15771,Misophonia,Misophonia,Q2054837
+16017,Human papillomavirus infection,Human papillomavirus infection,Q184627
+16156,Protozoa,Protozoa,Q101274
+16280,Autopsy,Autopsy,Q41482
+16303,Cardiopulmonary resuscitation,Cardiopulmonary resuscitation,Q185325
+16334,Diphenhydramine,Diphenhydramine,Q413486
+16371,Helicobacter pylori,Helicobacter pylori,Q180556
+16411,Mediterranean diet,Mediterranean diet,Q47564
+16415,Metoclopramide,Metoclopramide,Q421095
+16421,Modafinil,Modafinil,Q410441
+16426,Narcolepsy,Narcolepsy,Q189561
+16442,Norepinephrine,Norepinephrine,Q186242
+16528,Tracheotomy,Tracheotomy,Q324921
+16539,Vitamin,Vitamin,Q34956
+16607,Ciprofloxacin,Ciprofloxacin,Q256602
+16610,Coma,Coma,Q159557
+16845,Blood,Blood,Q7873
+16896,HPV vaccine,HPV vaccine,Q900189
+16931,Nootropic,Nootropic,Q742487
+16933,Ophthalmology,Ophthalmology,Q161437
+16969,Tetanus,Tetanus,Q47790
+17059,Rapid antigen test,Rapid antigen test,Q27961635
+17086,Vivek Murthy,Vivek Murthy,Q15177638
+17094,Body mass index,Body mass index,Q131191
+17111,Atherosclerosis,Atherosclerosis,Q12252367
+17140,Fatty liver disease,Fatty liver disease,Q6058862
+17195,Type 1 diabetes,Type 1 diabetes,Q124407
+17252,Vitamin D,Vitamin D,Q175621
+17282,Addiction,Addiction,Q12029
+17297,Anesthesia,Anesthesia,Q131130
+17358,Clonidine,Clonidine,Q412221
+17389,Diclofenac,Diclofenac,Q244408
+17461,Ibuprofen,Ibuprofen,Q186969
+17478,Laudanum,Laudanum,Q898739
+17490,Loperamide,Loperamide,Q423751
+17494,MDMA,MDMA,Q69488
+17509,Methocarbamol,Methocarbamol,Q411456
+17514,Mirtazapine,Mirtazapine,Q421930
+17516,Mitragyna speciosa,Mitragyna speciosa,Q139698
+17541,Naloxone,Naloxone,Q282902
+17543,Naltrexone,Naltrexone,Q409587
+17546,Naproxen,Naproxen,Q1215575
+17644,Serotonin syndrome,Serotonin syndrome,Q616181
+17843,Loratadine,Loratadine,Q424049
+17866,Omeprazole,Omeprazole,Q422210
+18002,Acute myeloid leukemia,Acute myeloid leukemia,Q264118
+18005,Addison's disease,Addison's disease,Q8282
+18015,Anaphylaxis,Anaphylaxis,Q168800
+18078,Gout,Gout,Q133087
+18079,Graves' disease,Graves' disease,Q16483
+18084,Hashimoto's thyroiditis,Hashimoto's thyroiditis,Q11094
+18166,Nystagmus,Nystagmus,Q220989
+18195,Rheumatic fever,Rheumatic fever,Q753904
+18294,Iron lung,Iron lung,Q1313477
+18319,Orthopedic surgery,Orthopedic surgery,Q216685
+18369,Urinary tract infection,Urinary tract infection,Q221668
+18554,Health,Health,Q12147
+18673,Pharmaceutical industry in India,Pharmaceutical industry in India,Q17082849
+18829,Circumcision,Circumcision,Q83345
+18978,Haemophilia,Haemophilia,Q134003
+19025,Lymphadenopathy,Lymphadenopathy,Q847726
+19101,Ryan White,Ryan White,Q320163
+19138,Toxoplasmosis,Toxoplasmosis,Q154878
+19219,Avicenna,Avicenna,Q8011
+19275,Deep vein thrombosis,Deep vein thrombosis,Q1762339
+19311,Glasgow Coma Scale,Glasgow Coma Scale,Q461644
+19338,Hypothermia,Hypothermia,Q1036696
+19357,Jaundice,Jaundice,Q133244
+19382,Medicare (United States),Medicare (United States),Q559392
+19408,Oxygen saturation (medicine),Oxygen saturation (medicine),Q3045040
+19559,Adrenaline,Adrenaline,Q132621
+19585,Areca nut,Areca nut,Q1816679
+19645,Cleft lip and cleft palate,Cleft lip and cleft palate,Q222634
+19676,Crack cocaine,Crack cocaine,Q330694
+19685,Datura,Datura,Q192497
+19750,Fetal alcohol spectrum disorder,Fetal alcohol spectrum disorder,Q17002116
+19794,Intracerebral hemorrhage,Intracerebral hemorrhage,Q1368943
+19803,Khat,Khat,Q207642
+20013,Vasculitis,Vasculitis,Q644318
+20151,Amlodipine,Amlodipine,Q411347
+20393,Hyoscine,Scopolamine,Q337188
+20496,Minoxidil,Minoxidil,Q424165
+20575,Phentermine,Phentermine,Q418157
+20599,Promethazine,Promethazine,Q422970
+20606,Pseudoephedrine,Pseudoephedrine,Q263958
+20821,Antihistamine,Antihistamine,Q324089
+20853,Citalopram,Citalopram,Q409672
+21009,Trazodone,Trazodone,Q411457
+21015,Venlafaxine,Venlafaxine,Q898407
+21131,Acute radiation syndrome,Acute radiation syndrome,Q275459
+21184,Death,Death,Q4
+21317,Lead poisoning,Lead poisoning,Q110315
+21356,Mesothelioma,Mesothelioma,Q1077603
+21683,Lobotomy,Lobotomy,Q207684
+21803,Phineas Gage,Phineas Gage,Q316742
+21995,Wolfgang Wodarg,Wolfgang Wodarg,Q84698
+22000,Nostradamus,Nostradamus,Q39978
+22186,Scientific method,Scientific method,Q46857
+23141,Intracranial aneurysm,Intracranial aneurysm,Q1198391
+23478,Potassium,Potassium,Q703
+23869,Synthetic cannabinoids,Synthetic cannabinoids,Q19904200
+24102,Buspirone,Buspirone,Q412194
+24309,Hydroxyzine,Hydroxyzine,Q421937
+24347,Ondansetron,Ondansetron,Q410011
+24594,Hyaluronic acid,Hyaluronic acid,Q337231
+25196,Adderall,Adderall,Q935761
+25247,Down syndrome,Down syndrome,Q47715
+25373,Lupus,Lupus,Q1485
+25384,Alopecia areata,Alopecia areata,Q5075435
+25418,Basal-cell carcinoma,Basal-cell carcinoma,Q809758
+25433,Cellulitis,Cellulitis,Q876887
+25451,Cushing's syndrome,Cushing's syndrome,Q219102
+25455,Dermatitis,Dermatitis,Q229256
+25491,Folliculitis,Folliculitis,Q942755
+25504,Hair loss,Hair loss,Q181391
+25530,Keloid,Keloid,Q1131260
+25532,Keratosis pilaris,Keratosis pilaris,Q1637035
+25535,Klinefelter syndrome,Klinefelter syndrome,Q207133
+25545,Lipoma,Lipoma,Q689985
+25590,Physical fitness,Physical fitness,Q309252
+25594,Pityriasis rosea,Pityriasis rosea,Q1125160
+25629,Seborrhoeic dermatitis,Seborrhoeic dermatitis,Q448310
+25672,Vitiligo,Vitiligo,Q180152
+25774,Sciatica,Sciatica,Q565276
+25786,Trigeminal neuralgia,Trigeminal neuralgia,Q1132120
+26312,Viktor Frankl,Viktor Frankl,Q154723
+26400,Leukemia,Leukemia,Q29496
+26419,Non-Hodgkin lymphoma,Non-Hodgkin lymphoma,Q1138590
+26586,Delirium tremens,Delirium tremens,Q209647
+26689,Priapism,Priapism,Q156590
+29098,Cannabinoid hyperemesis syndrome,Cannabinoid hyperemesis syndrome,Q5032577
+29460,Alcohol intoxication,Alcohol intoxication,Q205972
+29468,Barbiturate overdose,Barbiturate overdose,Q1184752
+29476,Combined drug intoxication,Combined drug intoxication,Q1033086
+29632,Atorvastatin,Atorvastatin,Q668093
+29707,Psoriatic arthritis,Psoriatic arthritis,Q511097
+30193,Ehlers–Danlos syndromes,Ehlers–Danlos syndrome,Q1141499
+30206,Angelman syndrome,Angelman syndrome,Q535364
+30367,Macular degeneration,Macular degeneration,Q27429789
+30394,Osteogenesis imperfecta,Osteogenesis imperfecta,Q749409
+30414,Postural orthostatic tachycardia syndrome,Postural orthostatic tachycardia syndrome,Q620760
+30497,Ménière's disease,Ménière's disease,Q460167
+30548,Vertigo,Vertigo,Q10686316
+30592,Andrew Wakefield,Andrew Wakefield,Q508568
+30838,Bhopal disaster,Bhopal disaster,Q129029
+31015,Miscarriage,Miscarriage,Q28693
+31068,Stillbirth,Stillbirth,Q745832
+31165,Triple X syndrome,Trisomy X,Q510912
+31217,Dandruff,Dandruff,Q117484
+31311,Pancreatic cancer,Pancreatic cancer,Q212961
+31601,Human body temperature,Human body temperature,Q16679262
+31698,Childbirth,Childbirth,Q34581
+31734,Female genital mutilation,Female genital mutilation,Q208373
+31845,Micropenis,Micropenis,Q1471642
+31909,Sex assignment,Sex assignment,Q7458483
+31973,Hasnat Khan,Hasnat Khan,Q5679375
+32193,Feral child,Feral child,Q258146
+32388,Angina,Angina,Q180762
+32397,Erysipelas,Erysipelas,Q207092
+32399,False positives and false negatives,False positives and false negatives,Q18207010
+32402,Hives,Hives,Q187440
+32439,Gunshot wound,Gunshot wound,Q2140674
+32469,Blunt trauma,Blunt trauma,Q770709
+32495,Endoscopy,Endoscopy,Q212809
+32514,Hematoma,Hematoma,Q468787
+32525,Laparoscopy,Laparoscopy,Q675754
+32575,Ultrasound,Ultrasound,Q162564
+32673,Lactose intolerance,Lactose intolerance,Q219223
+32761,Amyloidosis,Amyloidosis,Q816798
+32810,Coronary thrombosis,Coronary thrombosis,Q707774
+32812,Costochondritis,Costochondritis,Q5175170
+32827,Endometriosis,Endometriosis,Q205764
+33349,Rape of males,Rape of males,Q11343419
+33354,Rape statistics,Rape statistics,Q7293913
+33433,Vaginal discharge,Vaginal discharge,Q778502
+33767,COVID-19 lockdown in India,COVID-19 lockdown in India,Q88580475
+33891,Everywhere at the End of Time,Everywhere at the End of Time,Q104771220
+34062,Assisted suicide,Assisted suicide,Q689846
+34105,Euthanasia,Euthanasia,Q100159
+34126,Hanging,Hanging,Q175111
+34200,Salmonella,Salmonella,Q150839
+34724,Chlamydia,Chlamydia,Q153356
+34743,Electrocardiography,Electrocardiography,Q79785
+34890,Trypophobia,Trypophobia,Q560107
+34901,List of phobias,List of phobias,Q327658
+34939,Caesarean section,Caesarean section,Q228036
+35002,In vitro fertilisation,In vitro fertilisation,Q200117
+35462,Dark triad,Dark triad,Q1266051
+35729,Digoxin,Digoxin,Q422222
+35756,Raynaud syndrome,Raynaud syndrome,Q5142470
+35769,Chilblains,Chilblains,Q2141001
+35787,Sildenafil,Sildenafil,Q191521
+35843,Ascites,Ascites,Q193889
+35853,Blood alcohol content,Blood alcohol content,Q886470
+35872,Denatured alcohol,Denatured alcohol,Q855523
+35892,Dupuytren's contracture,Dupuytren's contracture,Q1330254
+35897,Enema,Enema,Q194517
+35999,Saline (medicine),Saline (medicine),Q275792
+36177,Carbon monoxide poisoning,Carbon monoxide poisoning,Q125367
+36186,Cyanide poisoning,Cyanide poisoning,Q883082
+36472,Glioblastoma,Glioblastoma,Q282142
+36694,Shell shock,Shell shock,Q15061465
+36703,Traffic collision,Traffic collision,Q9687
+36780,Botulism,Botulism,Q154865
+36793,Cefalexin,Cefalexin,Q411417
+37147,List of common misconceptions,Lists of common misconceptions,Q186174
+37351,Drowning,Drowning,Q506616
+37482,Ionizing radiation,Ionizing radiation,Q186161
+37892,Dyslexia,Dyslexia,Q132971
+37949,Pedophilia,Pedophilia,Q8388
+38031,Achondroplasia,Achondroplasia,Q340594
+38101,Conjoined twins,Conjoined twins,Q216866
+38326,Plastic surgery,Plastic surgery,Q182442
+38433,Vegetarianism,Vegetarianism,Q83364
+38656,Dermatophytosis,Dermatophytosis,Q1909343
+39172,B vitamins,B vitamins,Q183206
+39311,Pre-eclampsia,Pre-eclampsia,Q61335
+39325,Rickets,Rickets,Q183392
+39373,Vitamin K,Vitamin K,Q182338
+39554,Metformin,Metformin,Q19484
+39577,Doctor (title),Doctor (title),Q4618975
+39595,"Bachelor of Medicine, Bachelor of Surgery","Bachelor of Medicine, Bachelor of Surgery",Q13948235
+39817,Hiatal hernia,Hiatal hernia,Q727153
+39821,Peptic ulcer disease,Peptic ulcer disease,Q172941
+39836,Rochelle Walensky,Rochelle Walensky,Q34445539
+39849,Blood type,Blood type,Q47657
+39902,Hh blood group,Hh blood group,Q545403
+39940,Rh blood group system,Rh blood group system,Q425832
+40005,NFPA 704,NFPA 704,Q208273
+40863,Acromegaly,Acromegaly,Q189580
+40906,Diabetic ketoacidosis,Diabetic ketoacidosis,Q877827
+40912,Endocrinology,Endocrinology,Q162606
+41031,Asphyxia,Asphyxia,Q193840
+41071,Precordial catch syndrome,Precordial catch syndrome,Q3408834
+41256,Subdural hematoma,Subdural hematoma,Q3144926
+41536,Prader–Willi syndrome,Prader–Willi syndrome,Q594013
+41584,Williams syndrome,Williams syndrome,Q558077
+41659,Cetirizine,Cetirizine,Q423075
+41682,Famotidine,Famotidine,Q411159
+41946,Chemical castration,Chemical castration,Q1336483
+42001,List of paraphilias,List of paraphilias,Q2654782
+42081,Sleep paralysis,Sleep paralysis,Q486851
+42123,Exploding head syndrome,Exploding head syndrome,Q3106901
+42131,Hypnagogia,Hypnagogia,Q1641220
+42133,Hypnic jerk,Hypnic jerk,Q1308944
+42318,Dyscalculia,Dyscalculia,Q742672
+42522,Epidural hematoma,Epidural hematoma,Q2716919
+42618,Subarachnoid hemorrhage,Subarachnoid hemorrhage,Q693442
+42639,Plantar fasciitis,Plantar fasciitis,Q52851
+42691,Necrotizing fasciitis,Necrotizing fasciitis,Q1145674
+42716,Spinal stenosis,Spinal stenosis,Q1478321
+42747,Asbestos,Asbestos,Q104085
+42817,Finasteride,Finasteride,Q424167
+43112,Melanin,Melanin,Q187526
+43169,Waardenburg syndrome,Waardenburg syndrome,Q1151801
+44003,Leech,Leech,Q43012
+44162,Sadomasochism,Sadomasochism,Q2211650
+44332,Beau's lines,Beau's lines,Q4877328
+44826,Sanjay Gupta,Sanjay Gupta,Q510034
+45820,Spinal disc herniation,Disc herniation,Q697117
+46105,Florence Nightingale,Florence Nightingale,Q37103
+46141,Bright's Disease,Bright's disease,Q3246646
+46245,Hippocratic Oath,Hippocratic Oath,Q134990
+46934,Kizzmekia Corbett,Kizzmekia Corbett-Helaire,Q88948269
+47046,Phimosis,Phimosis,Q382641
+47071,Semen analysis,Semen analysis,Q1501844
+47076,Smegma,Smegma,Q156102
+47094,Vasectomy,Vasectomy,Q690838
+47737,Hidradenitis suppurativa,Hidradenitis suppurativa,Q341999
+48101,Pantoprazole,Pantoprazole,Q286846
+48175,Lewy body dementias,Lewy body dementia,Q1331905
+48205,Joseph Merrick,Joseph Merrick,Q215762
+48661,Myelodysplastic syndrome,Myelodysplastic syndrome,Q954625
+48677,Polycythemia vera,Polycythemia vera,Q948318
+48869,Trepanning,Trepanning,Q472953
+48915,Human skin color,Human skin color,Q853516
+48970,Inbreeding,Inbreeding,Q38978
+49717,Phlebotomy,Phlebotomy,Q3595842
+49823,Agent Orange,Agent Orange,Q215946
+50172,Perfluorooctanoic acid,Perfluorooctanoic acid,Q418348
+50665,Aplastic anemia,Aplastic anemia,Q846316
+50714,Nitrofurantoin,Nitrofurantoin,Q422669
+50833,Hyperemesis gravidarum,Hyperemesis gravidarum,Q391556
+50849,Multiple birth,Multiple birth,Q25671
+51359,Intermittent fasting,Intermittent fasting,Q1666254
+51509,Pica (disorder),Pica (disorder),Q1134891
+51558,Veganism,Veganism,Q181138
+51707,Microcephaly,Microcephaly,Q431643
+52343,Bristol stool scale,Bristol stool scale,Q771438
+53565,Cardiac cycle,Cardiac cycle,Q257319
+53757,Christiaan Barnard,Christiaan Barnard,Q188803
+54231,Drug,Drug,Q8386
+54437,Doctor of Osteopathic Medicine,Doctor of Osteopathic Medicine,Q5287521
+54537,Thalassemia,Thalassemia,Q185137
+55443,Penis enlargement,Penis enlargement,Q620958
+55446,Sex reassignment surgery,Gender-affirming surgery,Q1053501
+55740,First aid,First aid,Q133981
+56042,Novichok agent,Novichok,Q826629
+56339,Ricin,Ricin,Q408668
+57013,Sudden infant death syndrome,SIDS,Q161801
+57063,Type A and Type B personality theory,Type A and Type B personality theory,Q2903013
+57517,Tonsil stones,Tonsil stones,Q1154321
+57690,Abortion law,Abortion law,Q1119225
+57746,Cryonics,Cryonics,Q633581
+57963,Rigor mortis,Rigor mortis,Q274095
+58471,Gravidity and parity,Gravidity and parity,Q25661
+58523,Tampon,Tampon,Q976338
+58873,Sandra Lee (dermatologist),Sandra Lee (dermatologist),Q47461822
+58969,Neuroendocrine tumor,Neuroendocrine tumor,Q1981276
+59431,Color blindness,Color blindness,Q133696
+59461,Haemophilia in European royalty,Haemophilia in European royalty,Q5638258
+59627,Mupirocin,Mupirocin,Q413578
+60324,Spina bifida,Spina bifida,Q844717
+60609,FFP standards,European respirator standards,Q3297368
+60804,Sucharit Bhakdi,Sucharit Bhakdi,Q1473437
+61556,List of countries by life expectancy,List of countries by life expectancy,Q842790
+61801,Astigmatism,Astigmatism,Q177895
+61810,Amblyopia,Amblyopia,Q207855
+61975,Visual acuity,Visual acuity,Q555066
+61984,Shyamala Gopalan,Shyamala Gopalan Harris,Q60844968
+62230,Polydactyly,Polydactyly,Q371520
+62325,Benzonatate,Benzonatate,Q2070778
+62688,Uremia,Uremia,Q13365776
+64300,Kidney stone disease,Kidney stone disease,Q178623
+65002,Factitious disorder imposed on another,Factitious disorder imposed on another,Q1414765
+65452,Sex reassignment surgery (male-to-female),Feminizing surgery,Q7458534
+65630,Scurvy,Scurvy,Q163865
+65820,Polytetrafluoroethylene,Polytetrafluoroethylene,Q143252
+66310,Helium,Helium,Q560
+66761,Affordable Care Act,Affordable Care Act,Q1414593
+68695,List of dangerous snakes,List of dangerous snakes,Q17119208
+68885,Rorschach test,Rorschach test,Q488532
+68920,Anatomy,Anatomy,Q514
+69619,John Harvey Kellogg,John Harvey Kellogg,Q380036
+71734,Dwarfism,Dwarfism,Q194101
+72286,Cyanide,Cyanide,Q55076544
+72907,Anencephaly,Anencephaly,Q529292
+72924,Cleidocranial dysostosis,Cleidocranial dysostosis,Q781618
+73006,Treacher Collins syndrome,Treacher Collins syndrome,Q744790
+73886,Mikhail Varshavski,Doctor Mike,Q28967863
+73987,Eluru outbreak,Eluru outbreak,Q104019099
+74656,Heterochromia iridum,Heterochromia,Q461486
+75399,Zyklon B,Zyklon B,Q152409
+75671,Pattern hair loss,Pattern hair loss,Q2276095
+75803,Flint water crisis,Flint water crisis,Q22022495
+76547,Smelling salts,Smelling salts,Q907235
+76857,Vaginoplasty,Vaginoplasty,Q1537534
+81275,Prosopagnosia,Prosopagnosia,Q244438
+82204,Snuff (tobacco),Snuff (tobacco),Q212894
+82601,List of medical abbreviations: Latin abbreviations,List of medical abbreviations: Latin abbreviations,Q6627821
+84458,Bed bug,Bed bug,Q48385308
+86046,List of youngest birth mothers,,
+88376,Deepak Chopra,Deepak Chopra,Q318506
+90592,VO2 max,VO2 max,Q60354
+91017,Dancing plague of 1518,Dancing plague of 1518,Q3295141
+91315,Electronic cigarette,Electronic cigarette,Q189511
+92525,Lisinopril,Lisinopril,Q412208
+96159,Reflex syncope,Reflex syncope,Q2667159
+98302,Aqua Tofana,Aqua Tofana,Q622950
+99326,Aphantasia,Aphantasia,Q20707611
+100361,Jeffrey Zients,Jeff Zients,Q3275786
+101705,Kinesiology,Kinesiology,Q657632
+102095,Fatal insomnia,Fatal insomnia,Q862872
+102600,Noise pollution,Noise pollution,Q92251
+103162,Progeria,Progeria,Q213098
+106574,Howard Krein,Howard Krein,Q100331973
+106902,Blue balls,Epididymal hypertension,Q1737225
+109141,Céline Gounder,Céline Gounder,Q50874807
+111036,Daughter from California syndrome,Daughter from California syndrome,Q25111310
+111457,Maladaptive daydreaming,Maladaptive daydreaming,Q8776355
+114284,"Doogie Howser, M.D.","Doogie Howser, M.D.",Q937913
+116881,Depersonalization-derealization disorder,Depersonalization-derealization disorder,Q2338307
+117141,Sleep sex,Sleep sex,Q1637663

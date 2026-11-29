@@ -1,0 +1,16 @@
+{
+  "release_date": "2026-11-29",
+  "triples": 89996,
+  "articles": 1000,
+  "measurements": 12995,
+  "wikidata_links": 999,
+  "renamed_titles": 47,
+  "missing_pages": 1,
+  "pages_without_wikidata_item": 0,
+  "skipped_flesch": 5,
+  "skipped_kincaid": 0,
+  "missing_ranks": 4,
+  "unknown_quality_class": 7,
+  "unknown_importance": 7,
+  "conforms": true
+}
